@@ -1,0 +1,31 @@
+#
+# Copyright (C) 2020-2024 The OrangeFox Recovery Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Inherit base recovery product configuration
+$(call inherit-product, $(LOCAL_PATH)/twrp_RMX3171.mk)
+
+# Override product name for OrangeFox
+PRODUCT_NAME := fox_RMX3171
+
+# OrangeFox Recovery flags (720x1600 HD+ waterdrop notch)
+OF_AB_DEVICE := 0
+OF_MAINTAINER := community
+OF_SCREEN_H := 1600
+OF_STATUS_H := 56
+OF_STATUS_INDENT_LEFT := 48
+OF_STATUS_INDENT_RIGHT := 48
+OF_HIDE_NOTCH := 1
+OF_CLOCK_POS := 1
+OF_ALLOW_DISABLE_NAVBAR := 0
+OF_USE_MAGISKBOOT := 1
+OF_USE_MAGISKBOOT_FOR_ALL_PATCHES := 1
+OF_DONT_PATCH_ENCRYPTED_DEVICE := 1
+OF_NO_TREBLE_COMPATIBILITY_CHECK := 1
+OF_SUPPORT_ALL_BLOCK_OTA_UPDATES := 1
+OF_SKIP_MULTIUSER_FOLDERS_BACKUP := 1
+OF_FIX_DECRYPTION_ON_DATA_MEDIA := 1
+OF_TWRP_COMPATIBILITY_MODE := 1
+OF_NO_SPLASH_CHANGE := 1
